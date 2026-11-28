@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.Rhistory
+.RData
+/reproduced/
+/research/nhanes_2026/**/outputs/
+/research/nhanes_2026/**/raw/
+/research/nhanes_2026/bootstrap_coverage_2000/performance.csv

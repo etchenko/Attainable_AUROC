@@ -1,0 +1,362 @@
+[
+  {
+    "filename": "DEMO.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:10.881635+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "a17bd1ebfd6007b8dc93f16259cb090678eb6c467a39363b7e932bba15febf89",
+    "bytes": 11500560,
+    "last_modified": "Thu, 22 May 2014 14:25:43 GMT",
+    "etag": "\"51e62fb7c975cf1:0\""
+  },
+  {
+    "filename": "DEMO.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/DEMO.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:01.327657+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "3757ef13473397ba968273ee4e7d449c3e2dfa0adb45a0faabddd438ff3e23f9",
+    "bytes": 339632,
+    "last_modified": "Mon, 18 Nov 2024 16:25:35 GMT",
+    "etag": "\"47c7d97ed639db1:0\""
+  },
+  {
+    "filename": "NHANES_1999_2000_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_1999_2000_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:01.924736+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "562bd367107add0b2b40fed36a062d8b194fca31e11aab897a0efad4bebc8b26",
+    "bytes": 487666,
+    "last_modified": "Tue, 26 Apr 2022 15:57:14 GMT",
+    "etag": "\"6335344c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_B.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:03.557071+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "6458dc2307cee244ab6ba26f70ec78c7b842ffc68e668bc43f0ab6b9737937d9",
+    "bytes": 3273520,
+    "last_modified": "Thu, 22 May 2014 14:27:06 GMT",
+    "etag": "\"97881e8c975cf1:0\""
+  },
+  {
+    "filename": "DEMO_B.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2001/DataFiles/DEMO_B.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:03.048115+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "a2e47fd9692f9e62a4823f746bbdb60b67a67b60946ded4f7f30102ebcf20825",
+    "bytes": 135103,
+    "last_modified": "Mon, 18 Nov 2024 16:25:35 GMT",
+    "etag": "\"e69fd27ed639db1:0\""
+  },
+  {
+    "filename": "NHANES_2001_2002_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2001_2002_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:04.698322+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "2788c8c8a02995ea5686882b5fe65b4b9cd415016031525f8a3c1a3646c47f1b",
+    "bytes": 540362,
+    "last_modified": "Tue, 26 Apr 2022 15:57:14 GMT",
+    "etag": "\"45ad454c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_C.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:08.249702+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "2a2fdb88263337bfa06f0516bfb419631595f0a0ee88fb96069bed13d1857c6f",
+    "bytes": 3569840,
+    "last_modified": "Thu, 22 May 2014 14:31:55 GMT",
+    "etag": "\"5c265e94ca75cf1:0\""
+  },
+  {
+    "filename": "DEMO_C.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2003/DataFiles/DEMO_C.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:04.936604+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "d4193186dc2c10290c9b191acd4871a92c56250b8087b4becb50736383c417c3",
+    "bytes": 149547,
+    "last_modified": "Mon, 18 Nov 2024 16:25:35 GMT",
+    "etag": "\"62b1cd7ed639db1:0\""
+  },
+  {
+    "filename": "NHANES_2003_2004_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2003_2004_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:09.501389+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "639f6b3292a55b112fbfc842954af3d8d32bcce287cd8ae49319e5aca1c033c0",
+    "bytes": 495722,
+    "last_modified": "Tue, 26 Apr 2022 15:57:14 GMT",
+    "etag": "\"77fb534c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_D.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:14.900286+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af",
+    "bytes": 3566560,
+    "last_modified": "Thu, 22 May 2014 14:35:34 GMT",
+    "etag": "\"c8611a17cb75cf1:0\""
+  },
+  {
+    "filename": "DEMO_D.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:09.425450+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "0aec18aba7676aa3ade3d925763c6852e9e2d85c6dadc90bdbe062723d5c60ee",
+    "bytes": 147978,
+    "last_modified": "Mon, 18 Nov 2024 16:25:32 GMT",
+    "etag": "\"842e177dd639db1:0\""
+  },
+  {
+    "filename": "NHANES_2005_2006_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2005_2006_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:11.359612+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "69388ea13a4f395f29d9d21bc51941b9759003490d4b00f6ff12a1bc5f8dba5c",
+    "bytes": 506774,
+    "last_modified": "Tue, 26 Apr 2022 15:57:14 GMT",
+    "etag": "\"8a79624c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_E.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:12.454041+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "02b8e97703d04bc99769c751881bece51ac9ba68cf18a2992a45d3bdfb856147",
+    "bytes": 3498080,
+    "last_modified": "Thu, 22 May 2014 14:38:16 GMT",
+    "etag": "\"aeaedc77cb75cf1:0\""
+  },
+  {
+    "filename": "DEMO_E.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:12.123870+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "0bb161439f6a387f44f2afb642451193190d76a92ad6de6c7ae83668d4647a64",
+    "bytes": 158272,
+    "last_modified": "Mon, 18 Nov 2024 16:25:34 GMT",
+    "etag": "\"2f65d7ed639db1:0\""
+  },
+  {
+    "filename": "NHANES_2007_2008_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2007_2008_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:13.082542+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "75f89bd545a13ba726a7eb56de4d62f6dfc8f0f76d505dc18ced9752d5e2c77d",
+    "bytes": 498376,
+    "last_modified": "Tue, 26 Apr 2022 15:57:15 GMT",
+    "etag": "\"1ec66e4c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_F.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:15.153399+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "78c4d4a6e5eafa9da3bbb24a90d140fef5d8c0cda932a7ff8ee609288d4fae07",
+    "bytes": 3631600,
+    "last_modified": "Thu, 22 May 2014 14:40:19 GMT",
+    "etag": "\"2de058c1cb75cf1:0\""
+  },
+  {
+    "filename": "DEMO_F.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:13.141188+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "c3a26469d6f9f53bedf47f9313eba66fead267a6777e5aab43cf4184ec7b2564",
+    "bytes": 154401,
+    "last_modified": "Thu, 31 Jul 2025 15:15:06 GMT",
+    "etag": "\"b695f5e52d2dc1:0\""
+  },
+  {
+    "filename": "NHANES_2009_2010_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2009_2010_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:15.832741+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "eabf074331e20d3f3cbb8ddf21e3a43e517f5694187c12b755741f4472894786",
+    "bytes": 517751,
+    "last_modified": "Tue, 26 Apr 2022 15:57:15 GMT",
+    "etag": "\"bb487d4c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_G.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:27.202939+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d",
+    "bytes": 3753760,
+    "last_modified": "Mon, 10 Nov 2014 19:56:35 GMT",
+    "etag": "\"4ec9b46e20fdcf1:0\""
+  },
+  {
+    "filename": "DEMO_G.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:15.931638+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "5a8b2bc790f2a70705f035c398a76f7a8bbb5ec92323929cbbf04eb0428f59d7",
+    "bytes": 167583,
+    "last_modified": "Thu, 31 Jul 2025 15:15:07 GMT",
+    "etag": "\"9d38be62d2dc1:0\""
+  },
+  {
+    "filename": "NHANES_2011_2012_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2011_2012_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:20.390001+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "ff98b6c87172643426b1c6d20f76495592bebd618ea18f742d98a44b84456b30",
+    "bytes": 475574,
+    "last_modified": "Tue, 26 Apr 2022 15:57:15 GMT",
+    "etag": "\"9ba58c4c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_H.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:25.223603+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+    "bytes": 3833200,
+    "last_modified": "Thu, 23 Jul 2015 13:53:54 GMT",
+    "etag": "\"e4c16d34fc5d01:0\""
+  },
+  {
+    "filename": "DEMO_H.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:20.237068+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "686d31f7e0857fd0c16c9a9a4e9878ad1d6e3ec4cba9a904fcce4048c9506b68",
+    "bytes": 170377,
+    "last_modified": "Thu, 31 Jul 2025 15:15:07 GMT",
+    "etag": "\"5f791ee62d2dc1:0\""
+  },
+  {
+    "filename": "NHANES_2013_2014_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2013_2014_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:25.080093+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "588acea1d4cdf47a14cc9a35bd56e372739b8788d63ca0af98bf954c70c29905",
+    "bytes": 494268,
+    "last_modified": "Tue, 26 Apr 2022 15:57:15 GMT",
+    "etag": "\"6291984c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_I.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:31.024350+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d",
+    "bytes": 3756480,
+    "last_modified": "Wed, 09 Aug 2017 15:38:05 GMT",
+    "etag": "\"b824727e2511d31:0\""
+  },
+  {
+    "filename": "DEMO_I.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:26.216308+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "ae488b8a00e7cdbae20f2fb279819dcb180b03373efa13abf784c52a0b82e473",
+    "bytes": 172117,
+    "last_modified": "Thu, 31 Jul 2025 15:15:07 GMT",
+    "etag": "\"65b532e62d2dc1:0\""
+  },
+  {
+    "filename": "NHANES_2015_2016_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2015_2016_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:26.769134+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "f392baaf9c20a4c75bc9936775ba956e64528fa5ada5102b08f86f64e41e84a0",
+    "bytes": 484288,
+    "last_modified": "Tue, 26 Apr 2022 15:57:15 GMT",
+    "etag": "\"838ba94c8659d81:0\""
+  },
+  {
+    "filename": "DEMO_J.XPT",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt",
+    "retrieved_at_utc": "2026-10-15T20:34:30.474237+00:00",
+    "release": "NHANES demographics public cycle file",
+    "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+    "bytes": 3412720,
+    "last_modified": "Wed, 22 Jan 2020 20:48:57 GMT",
+    "etag": "\"f124cc5d65d1d51:0\""
+  },
+  {
+    "filename": "DEMO_J.html",
+    "official_url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm",
+    "retrieved_at_utc": "2026-10-15T20:34:28.121800+00:00",
+    "release": "NHANES cycle documentation",
+    "sha256": "07f8f1e7f884fab180ccf53c705652de9d663833fdad85b0d759919c8464cde0",
+    "bytes": 167262,
+    "last_modified": "Thu, 31 Jul 2025 15:15:07 GMT",
+    "etag": "\"67aa48e62d2dc1:0\""
+  },
+  {
+    "filename": "NHANES_2017_2018_MORT_2019_PUBLIC.dat",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/NHANES_2017_2018_MORT_2019_PUBLIC.dat",
+    "retrieved_at_utc": "2026-10-15T20:34:29.601981+00:00",
+    "release": "2019 public LMF, released 2022-04/05",
+    "sha256": "42989d4fe35754d696b770f26553b0a309c110a9e26ab0ee504be3eae5987523",
+    "bytes": 449623,
+    "last_modified": "Tue, 26 Apr 2022 15:57:15 GMT",
+    "etag": "\"8a6b84c8659d81:0\""
+  },
+  {
+    "filename": "R_ReadInProgramAllSurveys.R",
+    "official_url": "https://ftp.cdc.gov/pub/health_statistics/NCHS/datalinkage/linked_mortality/R_ReadInProgramAllSurveys.R",
+    "retrieved_at_utc": "2026-10-15T20:34:28.122326+00:00",
+    "release": "CDC May 2022 import program",
+    "sha256": "04c514fd6b798ceb7eeed1afea61f42c6cdd270734c1483e1803027ff9066ac3",
+    "bytes": 9146,
+    "last_modified": null,
+    "etag": null
+  },
+  {
+    "filename": "mortality_dictionary.pdf",
+    "official_url": "https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf",
+    "retrieved_at_utc": "2026-10-15T20:34:29.414681+00:00",
+    "release": "2019 LMF dictionary 2022-04-28",
+    "sha256": "5a62ebb5573030ce448756fc48f0618561d713aa4b48b9b1a2669ff20db7bbd6",
+    "bytes": 112039,
+    "last_modified": "Thu, 09 Jul 2026 01:23:28 GMT",
+    "etag": "\"41b9de8b41fdd1:0\""
+  },
+  {
+    "filename": "mortality_description.pdf",
+    "official_url": "https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-file-description.pdf",
+    "retrieved_at_utc": "2026-10-15T20:34:30.717973+00:00",
+    "release": "2019 LMF description May 2022",
+    "sha256": "2e9cae2ffd17b276d200f9388860e682f995a7210bb004bdba54f63f412e446c",
+    "bytes": 192881,
+    "last_modified": "Thu, 09 Jul 2026 01:23:28 GMT",
+    "etag": "\"c26fcf8b41fdd1:0\""
+  },
+  {
+    "filename": "mortality_linkage.html",
+    "official_url": "https://www.cdc.gov/nchs/linked-data/mortality-files/index.html",
+    "retrieved_at_utc": "2026-10-15T20:34:30.999471+00:00",
+    "release": "CDC live linkage page 2026-07-07",
+    "sha256": "0d599231ec9d3450066a9d9537b9a83272746b87336c73e6ea45ca2e8aeb55c3",
+    "bytes": 52345,
+    "last_modified": null,
+    "etag": null
+  },
+  {
+    "filename": "weighting.html",
+    "official_url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx",
+    "retrieved_at_utc": "2026-10-15T20:34:31.419157+00:00",
+    "release": "CDC live NHANES weighting tutorial",
+    "sha256": "2917c4a67e6b3bbdb4aaf1d282c07fb9440198721ee8c05222c7fcac7c2a836c",
+    "bytes": 414434,
+    "last_modified": null,
+    "etag": null
+  },
+  {
+    "filename": "variance.html",
+    "official_url": "https://wwwn.cdc.gov/nchs/nhanes/tutorials/varianceestimation.aspx",
+    "retrieved_at_utc": "2026-10-15T20:34:31.514656+00:00",
+    "release": "CDC live NHANES variance tutorial",
+    "sha256": "65aa4e7056144cacbf311161e1cc7d283d8a7508aa82bb4ecd75aa12c1fbdd87",
+    "bytes": 411202,
+    "last_modified": null,
+    "etag": null
+  }
+]

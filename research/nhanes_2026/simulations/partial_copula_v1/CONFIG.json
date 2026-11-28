@@ -1,0 +1,187 @@
+{
+  "created_utc": "2026-10-16T13:34:58.773961+00:00",
+  "seed": 2026101619,
+  "scenarios": [
+    {
+      "name": "independent_baseline",
+      "law": 0,
+      "n": 500,
+      "fit_theta": 0.0,
+      "censor": "independent_0.7",
+      "inference": true,
+      "index": 0,
+      "replications": 400,
+      "bootstrap": 99
+    },
+    {
+      "name": "dependent_baseline",
+      "law": 1,
+      "n": 500,
+      "fit_theta": 1.0,
+      "censor": "independent_0.7",
+      "inference": true,
+      "index": 1,
+      "replications": 400,
+      "bootstrap": 99
+    },
+    {
+      "name": "dependent_n2000",
+      "law": 1,
+      "n": 2000,
+      "fit_theta": 1.0,
+      "censor": "independent_0.7",
+      "inference": false,
+      "index": 2,
+      "replications": 400,
+      "bootstrap": 0
+    },
+    {
+      "name": "dependent_weibull",
+      "law": 2,
+      "n": 500,
+      "fit_theta": 1.0,
+      "censor": "independent_0.7",
+      "inference": false,
+      "index": 3,
+      "replications": 400,
+      "bootstrap": 0
+    },
+    {
+      "name": "nonoptimal_ranking",
+      "law": 3,
+      "n": 500,
+      "fit_theta": 1.0,
+      "censor": "independent_0.7",
+      "inference": false,
+      "index": 4,
+      "replications": 400,
+      "bootstrap": 0
+    },
+    {
+      "name": "heavy_censoring",
+      "law": 1,
+      "n": 500,
+      "fit_theta": 1.0,
+      "censor": "independent_2.0",
+      "inference": false,
+      "index": 5,
+      "replications": 400,
+      "bootstrap": 0
+    },
+    {
+      "name": "wrong_theta",
+      "law": 1,
+      "n": 500,
+      "fit_theta": 0.0,
+      "censor": "independent_0.7",
+      "inference": false,
+      "index": 6,
+      "replications": 400,
+      "bootstrap": 0
+    },
+    {
+      "name": "informative_censoring",
+      "law": 1,
+      "n": 500,
+      "fit_theta": 1.0,
+      "censor": "informative_T1",
+      "inference": false,
+      "index": 7,
+      "replications": 400,
+      "bootstrap": 0
+    },
+    {
+      "name": "lognormal_misspecification",
+      "law": 4,
+      "n": 500,
+      "fit_theta": 1.0,
+      "censor": "independent_0.7",
+      "inference": false,
+      "index": 8,
+      "replications": 400,
+      "bootstrap": 0
+    }
+  ],
+  "laws": [
+    {
+      "name": "independent_exponential",
+      "shape1": 1.0,
+      "scale1": 1.0,
+      "shape2": 1.0,
+      "scale2": 1.0,
+      "theta": 0.0,
+      "horizon": 1.0
+    },
+    {
+      "name": "dependent_exponential",
+      "shape1": 1.0,
+      "scale1": 1.0,
+      "shape2": 1.0,
+      "scale2": 1.0,
+      "theta": 1.0,
+      "horizon": 1.0
+    },
+    {
+      "name": "dependent_weibull",
+      "shape1": 1.4,
+      "scale1": 1.0,
+      "shape2": 2.0,
+      "scale2": 0.8,
+      "theta": 1.0,
+      "horizon": 1.0
+    },
+    {
+      "name": "nonoptimal_ranking",
+      "shape1": 1.0,
+      "scale1": 0.25,
+      "shape2": 1.0,
+      "scale2": 1.0,
+      "theta": 1.0,
+      "horizon": 1.0
+    },
+    {
+      "name": "lognormal_misspecification",
+      "family": "lognormal",
+      "location1": 0.0,
+      "sd1": 0.8,
+      "location2": 0.0,
+      "sd2": 0.8,
+      "theta": 1.0,
+      "horizon": 1.0
+    }
+  ],
+  "keys": [
+    "mixture_0.6",
+    "mixture_0.8",
+    "gaussian_0.6",
+    "gaussian_0.8"
+  ],
+  "grid": {
+    "na": 97,
+    "nz": 601,
+    "nx": 1537,
+    "amax": 16.0,
+    "xlow": -35.0,
+    "xhigh": 6.0,
+    "tail": 10.0
+  },
+  "power": 13,
+  "marker_error_sd": 0.05,
+  "code_hashes": {
+    "partial.py": "dbf156b51bfdca62d74c7d5224be58e31d50898fc3017e7fa738eead026ec43b",
+    "reference.R": "c18fecba22634946439bd5bff0eedc01c07f788158aadacc6ca69aa72aafaa4b",
+    "study.py": "18b109c39cf0e5cb5a7efd85274acfc92f719d27993d80eee16dedb37d77d506",
+    "validate.py": "eaa72991a8fa206de6d092336274631f2e9cff98b4c7069eda65e571fa0a0149",
+    "PROTOCOL.md": "ceb9f6bad7671015cc641ad3282dd5ed3ead384955c2eaa3f6966f6cd7f0d428",
+    "METHOD.md": "721fe86be6faa1418ecc9b7ea345e48ee18e38545bebaab5fc90001a2363b891"
+  },
+  "truth_sha256": "ac765267ab49559ce0b713c82571e9d36ceea156b8384a6c64f141cf269c717c",
+  "validation_sha256": "629a135913aa4da8306b1c619c576a5a9692945df3d3fa68dce4799316e40bfc",
+  "pilot_sha256": "e8b0067d2efda6f389d59c9260716b0572df7684cf8a914ba39c3704f10f79b2",
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0"
+  },
+  "coverage_mcse_at_95": 0.010897247358851683
+}

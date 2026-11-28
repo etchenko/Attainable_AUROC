@@ -1,0 +1,300 @@
+{
+  "created_utc": "2026-10-16T12:46:44.908986+00:00",
+  "seed": 2026101602,
+  "sigmas": [
+    0.0,
+    0.5,
+    1.5
+  ],
+  "scenario_source_hash": "b40f274601c6d3f60feb63766aa4400552c3febb2a4db7deef8197269895f6dc",
+  "scenarios": [
+    {
+      "name": "exp_n500_no_censor",
+      "law": {
+        "name": "unit_exponential",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 0.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "none",
+      "fit_theta": 0.0,
+      "inference": true,
+      "index": 0,
+      "replications": 800,
+      "bootstrap_replicates": 199
+    },
+    {
+      "name": "exp_n500_censor",
+      "law": {
+        "name": "unit_exponential",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 0.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "independent_0.7",
+      "fit_theta": 0.0,
+      "inference": true,
+      "index": 1,
+      "replications": 800,
+      "bootstrap_replicates": 199
+    },
+    {
+      "name": "exp_n2000_censor",
+      "law": {
+        "name": "unit_exponential",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 0.0,
+        "horizon": 1.0
+      },
+      "n": 2000,
+      "censor": "independent_0.7",
+      "fit_theta": 0.0,
+      "inference": false,
+      "index": 2,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    },
+    {
+      "name": "exp_heavy_censor",
+      "law": {
+        "name": "unit_exponential",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 0.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "independent_2.0",
+      "fit_theta": 0.0,
+      "inference": false,
+      "index": 3,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    },
+    {
+      "name": "weibull_censor",
+      "law": {
+        "name": "weibull_shapes",
+        "shape1": 1.4,
+        "scale1": 1.0,
+        "shape2": 2.0,
+        "scale2": 0.8,
+        "theta": 0.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "independent_0.7",
+      "fit_theta": 0.0,
+      "inference": false,
+      "index": 4,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    },
+    {
+      "name": "clayton_correct",
+      "law": {
+        "name": "clayton_equal",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 1.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "independent_0.7",
+      "fit_theta": 1.0,
+      "inference": true,
+      "index": 5,
+      "replications": 800,
+      "bootstrap_replicates": 199
+    },
+    {
+      "name": "clayton_assume_independent",
+      "law": {
+        "name": "clayton_equal",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 1.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "independent_0.7",
+      "fit_theta": 0.0,
+      "inference": false,
+      "index": 6,
+      "replications": 800,
+      "bootstrap_replicates": 0,
+      "fitted_model_pseudo_targets": {
+        "B": 0.9383200352440472,
+        "C0": 0.9383200352440472,
+        "calculation": "Independent quadrature of L1fit=sqrt(S), S=(2exp(s)-1)^-1; fitted independence with same observed law"
+      }
+    },
+    {
+      "name": "nonoptimal_ranking",
+      "law": {
+        "name": "clayton_nonoptimal",
+        "shape1": 1.0,
+        "scale1": 0.25,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 1.0,
+        "horizon": 1.0
+      },
+      "n": 2000,
+      "censor": "none",
+      "fit_theta": 1.0,
+      "inference": false,
+      "index": 7,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    },
+    {
+      "name": "informative_censor_stress",
+      "law": {
+        "name": "unit_exponential",
+        "shape1": 1.0,
+        "scale1": 1.0,
+        "shape2": 1.0,
+        "scale2": 1.0,
+        "theta": 0.0,
+        "horizon": 1.0
+      },
+      "n": 500,
+      "censor": "informative_T1",
+      "fit_theta": 0.0,
+      "inference": false,
+      "index": 8,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    },
+    {
+      "name": "nhanes_same_observed_theta0_n2000",
+      "law": {
+        "name": "nhanes_same_observed_theta0",
+        "shape1": 1.0,
+        "scale1": 264.6007965035023,
+        "shape2": 1.0,
+        "scale2": 104.80142600684383,
+        "theta": 0.0,
+        "horizon": 10,
+        "family": "fixed_observed_constant_hazards",
+        "share1": 0.2837054560599147,
+        "share2": 0.7162945439400853,
+        "observed_total_rate": 0.013321133014546746,
+        "calibration_source_hash": "e8ee5eecf4414a116c5ad3a20208994ba1ecabc10d8502c5995e69e36e376d24",
+        "calibration_features": "marginal ten-year incidence; age-sex distribution sampled independently of event times",
+        "calibration_uncertainty": "excluded; condition on fixed public weighted calibration features"
+      },
+      "n": 2000,
+      "censor": "none",
+      "fit_theta": 0.0,
+      "inference": false,
+      "index": 9,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    },
+    {
+      "name": "nhanes_same_observed_theta1_n2000",
+      "law": {
+        "name": "nhanes_same_observed_theta1",
+        "shape1": 1.0,
+        "scale1": 264.6007965035023,
+        "shape2": 1.0,
+        "scale2": 104.80142600684383,
+        "theta": 1.0,
+        "horizon": 10,
+        "family": "fixed_observed_constant_hazards",
+        "share1": 0.2837054560599147,
+        "share2": 0.7162945439400853,
+        "observed_total_rate": 0.013321133014546746,
+        "calibration_source_hash": "e8ee5eecf4414a116c5ad3a20208994ba1ecabc10d8502c5995e69e36e376d24",
+        "calibration_features": "marginal ten-year incidence; age-sex distribution sampled independently of event times",
+        "calibration_uncertainty": "excluded; condition on fixed public weighted calibration features"
+      },
+      "n": 2000,
+      "censor": "none",
+      "fit_theta": 1.0,
+      "inference": false,
+      "index": 10,
+      "replications": 800,
+      "bootstrap_replicates": 0
+    }
+  ],
+  "truth_hash": "7fba252db7f1da3ae3d06585ebf5b215b6adfca41538fdea1fb0fd34dca33c15",
+  "protocol_hash": "6265d72a95376ae132c3dc465f62cbdd0e6d264db440e2263fc5dbb643a3d418",
+  "validation_hash": "6edc3a91d4e01e2d74ccec62ed3eae02f6c6e77378a276dc17efd2652a0a55fa",
+  "code_hashes": {
+    "run_joint.py": "7d22fbc30f94290bda9ef18bdee902bd9644cf456ef67a405b69aeb0f8df4f9e",
+    "joint.py": "5031219d8be9b4bd9e1ec3d7e51ca8962a892df18e57843ff9dd2ea95812a88d",
+    "joint_assessment.R": "9ec4d977ae15f7d193807170a3ecc3049457b08785b547092516b375da3ea89f",
+    "validate_joint.py": "5e839822ef5d38603c613565c97a7b21555aad2a4eab4636218420d5af06e1b0"
+  },
+  "pilot": {
+    "rows": [
+      {
+        "scenario": "exp_n500_no_censor",
+        "fresh_39_seconds": 0.034363208018476143,
+        "fresh_failures": 0,
+        "new_component_199_seconds": 0.06559774998459034,
+        "entropy": [
+          2026101602,
+          900,
+          0
+        ]
+      },
+      {
+        "scenario": "exp_n500_censor",
+        "fresh_39_seconds": 0.03152783398400061,
+        "fresh_failures": 0,
+        "new_component_199_seconds": 0.05996470802347176,
+        "entropy": [
+          2026101602,
+          900,
+          1
+        ]
+      },
+      {
+        "scenario": "clayton_correct",
+        "fresh_39_seconds": 0.03589870798168704,
+        "fresh_failures": 0,
+        "new_component_199_seconds": 0.05919600001652725,
+        "entropy": [
+          2026101602,
+          900,
+          5
+        ]
+      }
+    ],
+    "estimated_replay_boot_seconds": 147.80676641967148,
+    "main_subjects_used": false,
+    "main_summaries_include_pilot": false
+  },
+  "versions": {
+    "python": "3.13.1",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0"
+  },
+  "datasets": 8800,
+  "marker_assessments": 26400,
+  "bootstrap_samples": 477600,
+  "marker_bootstrap_assessments": 1432800,
+  "coverage_mcse_at_95": 0.007705517503711221,
+  "scope": "Primary-only retrospective paired extension; new joint outcomes; no partial-signal or survey inference"
+}

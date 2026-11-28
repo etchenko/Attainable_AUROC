@@ -1,0 +1,243 @@
+{
+  "date": "2026-10-17",
+  "scope": "Exploratory NHANES III weak-dependence empirical assessment; prior evidence known; no new coverage claim.",
+  "source_sha256": {
+    "PLAN.md": "c86d9d061a3845000c0b7b5bb6bfd225e0b670d14a57e3f9269c5945193c42b8",
+    "SUPPORT_AMENDMENT.md": "adec3983a4e0659af766cfa9da298cbe6e372722b303d6d7610f6664a90e992c",
+    "data.py": "60623fbb6a7d721cc220c15034f129c3f2e9df4a88e6fdc63df602887f016b2c",
+    "model.py": "f4fc3a58678aad0c8430627f4cbf0065922060fe2904c513a2d9a346152a1e0a",
+    "analysis.py": "48ee554d34d0489c6825b9318753d92435bc65c3d9e646a733352f2c217ce7f3",
+    "validate.py": "a25d0222adf0e5ea97f223d0c7863247ce591e8e46686bfd0f149a54a7bb7f46",
+    "SOURCES.json": "ecdcd74970caa799e5e18f417b239bd718d5b66f99d4d0ee83ff3cde427d3c21"
+  },
+  "dependency_sha256": {
+    "research/nhanes_2026/empirical/fifteen_year_v1/model.py": "a34684f9041977f378d31cd0ab46ece2aa23121761c4a4d65a42933f6859e6ef",
+    "research/nhanes_2026/empirical/ceiling_v1/survey_v1/fast.py": "67f6b149cb82e04944a8f3ca962b3bc390f3c4d4b2ec7678042f0b7a41d217ab",
+    "research/nhanes_2026/empirical/ceiling_v1/ceiling.py": "ad443bcbeb8fafdf917beecc0ae5923fa22a1ed119330b0168f7e63441b6d6c2",
+    "research/nhanes_2026/empirical/ceiling_v1/survey_v1/truth.py": "f9c0b840809842d976b4811484cdb5c7fe602bb6b199736ad7468fea63386814",
+    "research/nhanes_2026/empirical/nhanes3_weak_v1/raw/adult.dat": "32a93a474cbd3bd0dd2ddc82153c47cf0b9f81eda025e255dd251bb5620a3adf",
+    "research/nhanes_2026/empirical/nhanes3_weak_v1/raw/adult.sas": "b8d61f5bc56590d95220d88058bb054995f3beb7aeb400af88868c2679f73d4c",
+    "research/nhanes_2026/empirical/nhanes3_weak_v1/raw/adult_documentation.pdf": "a5f03642de78afcaf22f923a6bb91971c485679b3da23d569ef00abe2e6c9b6e",
+    "research/nhanes_2026/empirical/nhanes3_weak_v1/raw/readme.txt": "1b43e0d0daf07f3f14525a2220ffb4a11ddf311a3853e9caa436059f1bef1eec",
+    "research/nhanes_2026/empirical/nhanes3_weak_v1/raw/NHANES_III_MORT_2019_PUBLIC.dat": "224293447dbb8ec9412acf05441ab7d271124a17419dba6cf236ae36d5dd5b98"
+  },
+  "input_sha256": "647f23ed20e98bb00da9b0c51bc7cb6d3528d079bc10af10149d59e453c57a95",
+  "settings": {
+    "primary": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    },
+    "static_age": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "none",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    },
+    "finer_time": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          12,
+          24,
+          48,
+          60,
+          72,
+          96,
+          120,
+          144,
+          180,
+          216,
+          240,
+          270,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    },
+    "flexible_age": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "spline",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    },
+    "common_phase": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": false
+      },
+      "assignment": null
+    },
+    "centered": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "centered",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    },
+    "missing_primary": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": "primary"
+    },
+    "missing_competing": {
+      "specification": {
+        "horizon": 276,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          277
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": "competing"
+    },
+    "horizon275": {
+      "specification": {
+        "horizon": 275,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          276
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    },
+    "horizon277": {
+      "specification": {
+        "horizon": 277,
+        "cuts": [
+          0,
+          24,
+          60,
+          120,
+          180,
+          240,
+          278
+        ],
+        "embedding": "left",
+        "age_time": "linear",
+        "cycle_baselines": true
+      },
+      "assignment": null
+    }
+  },
+  "theta": [
+    0,
+    0.25,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "primary_theta": 0,
+  "weak_theta": [
+    0.25,
+    0.5,
+    1
+  ],
+  "lowers": [
+    70,
+    65
+  ],
+  "ends": [
+    120,
+    180,
+    276
+  ],
+  "nodes": 512,
+  "refinement_nodes": 2048,
+  "checks_sha256": "e83377e8c3a19d90e4a4de5fbf17846ec56fc6eaf94f642c93ebc873cc4e173c",
+  "full_psus": 98,
+  "full_strata": 49,
+  "impact_flag": "C(theta=0)<=.95 is descriptive numerical flag, not a fit or hypothesis-test criterion."
+}

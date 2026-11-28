@@ -1,0 +1,37 @@
+[
+  {
+    "filename": "adult.dat",
+    "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/adult.dat",
+    "sha256": "32a93a474cbd3bd0dd2ddc82153c47cf0b9f81eda025e255dd251bb5620a3adf",
+    "bytes": 67107314,
+    "retrieved_utc": "2026-10-17T10:41:34.355587+00:00"
+  },
+  {
+    "filename": "adult.sas",
+    "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/adult.sas",
+    "sha256": "b8d61f5bc56590d95220d88058bb054995f3beb7aeb400af88868c2679f73d4c",
+    "bytes": 130935,
+    "retrieved_utc": "2026-10-17T10:41:32.369485+00:00"
+  },
+  {
+    "filename": "adult_documentation.pdf",
+    "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/ADULT-acc.pdf",
+    "sha256": "a5f03642de78afcaf22f923a6bb91971c485679b3da23d569ef00abe2e6c9b6e",
+    "bytes": 2863586,
+    "retrieved_utc": "2026-10-17T10:41:32.795912+00:00"
+  },
+  {
+    "filename": "readme.txt",
+    "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/readme.txt",
+    "sha256": "1b43e0d0daf07f3f14525a2220ffb4a11ddf311a3853e9caa436059f1bef1eec",
+    "bytes": 7635,
+    "retrieved_utc": "2026-10-17T10:41:32.284688+00:00"
+  },
+  {
+    "filename": "NHANES_III_MORT_2019_PUBLIC.dat",
+    "url": "https://ftp.cdc.gov/pub/health_statistics/nchs/datalinkage/linked_mortality/NHANES_III_MORT_2019_PUBLIC.dat",
+    "sha256": "224293447dbb8ec9412acf05441ab7d271124a17419dba6cf236ae36d5dd5b98",
+    "bytes": 1663910,
+    "retrieved_utc": "2026-10-17T10:41:36.344644+00:00"
+  }
+]
